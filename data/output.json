@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "climate-security-index",
-    "generated": "2026-12-05T20:33:23.936177+00:00",
+    "generated": "2026-12-06T07:39:10.671066+00:00",
     "mode": "live",
     "sources": [
       "NASA POWER Daily API",
@@ -13,7 +13,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-05T20:33:23.688119+00:00",
+    "issued_at": "2026-12-06T07:39:10.406550+00:00",
     "horizon": "0-90 days",
     "classification": "climate-security-pressure-not-conflict-or-famine-probability",
     "score": 58.6,
@@ -153,18 +153,18 @@
           }
         ],
         "retained": false,
-        "source_collected_at": "2026-12-05T20:33:19.341645+00:00"
+        "source_collected_at": "2026-12-06T07:39:07.340762+00:00"
       },
       {
         "id": "gdacs_impact_pressure",
         "label": "GDACS multi-hazard impact pressure",
         "available": true,
         "score": 60.0,
-        "current_30d_weight": 100.2,
+        "current_30d_weight": 99.2,
         "baseline_months": 12,
-        "baseline_median": 34.4,
-        "anomaly_z": 2.48,
-        "events_considered": 170,
+        "baseline_median": 36.0,
+        "anomaly_z": 2.11,
+        "events_considered": 169,
         "evidence": [
           {
             "id": "WF|1034254",
@@ -194,7 +194,7 @@
             "event_type": "WF",
             "country": "Benin, Niger, Burkina Faso",
             "weight": 1.2,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034136&episodeid=17&eventtype=WF"
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034136&episodeid=18&eventtype=WF"
           },
           {
             "id": "WF|1034253",
@@ -234,7 +234,57 @@
             "event_type": "WF",
             "country": "Ethiopia, South Sudan",
             "weight": 1.1,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034135&episodeid=13&eventtype=WF"
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034135&episodeid=14&eventtype=WF"
+          },
+          {
+            "id": "EQ|1581286",
+            "title": "Earthquake in Indonesia",
+            "date": "2026-12-06T06:03:19+00:00",
+            "alert_level": "Green",
+            "event_type": "EQ",
+            "country": "Indonesia",
+            "weight": 1.0,
+            "url": "https://www.gdacs.org/report.aspx?eventid=1581286&episodeid=1751018&eventtype=EQ"
+          },
+          {
+            "id": "TC|1001353",
+            "title": "Tropical Cyclone BERTRAND-27",
+            "date": "2026-12-03T06:00:00+00:00",
+            "alert_level": "Green",
+            "event_type": "TC",
+            "country": "",
+            "weight": 1.0,
+            "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=16&eventtype=TC"
+          },
+          {
+            "id": "EQ|1581275",
+            "title": "Earthquake in Indonesia",
+            "date": "2026-12-05T22:23:46+00:00",
+            "alert_level": "Green",
+            "event_type": "EQ",
+            "country": "Indonesia",
+            "weight": 1.0,
+            "url": "https://www.gdacs.org/report.aspx?eventid=1581275&episodeid=1751004&eventtype=EQ"
+          },
+          {
+            "id": "EQ|1581252",
+            "title": "Earthquake in Peru",
+            "date": "2026-12-05T21:55:39+00:00",
+            "alert_level": "Green",
+            "event_type": "EQ",
+            "country": "Peru",
+            "weight": 1.0,
+            "url": "https://www.gdacs.org/report.aspx?eventid=1581252&episodeid=1750980&eventtype=EQ"
+          },
+          {
+            "id": "EQ|1581228",
+            "title": "Earthquake in Japan",
+            "date": "2026-12-05T20:28:38+00:00",
+            "alert_level": "Green",
+            "event_type": "EQ",
+            "country": "Japan",
+            "weight": 1.0,
+            "url": "https://www.gdacs.org/report.aspx?eventid=1581228&episodeid=1750949&eventtype=EQ"
           },
           {
             "id": "EQ|1581223",
@@ -245,16 +295,6 @@
             "country": "South Of Kermadec Islands",
             "weight": 1.0,
             "url": "https://www.gdacs.org/report.aspx?eventid=1581223&episodeid=1750943&eventtype=EQ"
-          },
-          {
-            "id": "TC|1001353",
-            "title": "Tropical Cyclone BERTRAND-27",
-            "date": "2026-12-03T06:00:00+00:00",
-            "alert_level": "Green",
-            "event_type": "TC",
-            "country": "",
-            "weight": 1.0,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=14&eventtype=TC"
           },
           {
             "id": "EQ|1581209",
@@ -275,50 +315,10 @@
             "country": "Russia",
             "weight": 1.0,
             "url": "https://www.gdacs.org/report.aspx?eventid=1581190&episodeid=1750924&eventtype=EQ"
-          },
-          {
-            "id": "EQ|1581178",
-            "title": "Earthquake in Indonesia",
-            "date": "2026-12-05T13:06:22+00:00",
-            "alert_level": "Green",
-            "event_type": "EQ",
-            "country": "Indonesia",
-            "weight": 1.0,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1581178&episodeid=1750913&eventtype=EQ"
-          },
-          {
-            "id": "EQ|1581177",
-            "title": "Earthquake in Chile",
-            "date": "2026-12-05T12:46:55+00:00",
-            "alert_level": "Green",
-            "event_type": "EQ",
-            "country": "Chile",
-            "weight": 1.0,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1581177&episodeid=1750892&eventtype=EQ"
-          },
-          {
-            "id": "EQ|1581165",
-            "title": "Earthquake in México",
-            "date": "2026-12-05T10:40:51+00:00",
-            "alert_level": "Green",
-            "event_type": "EQ",
-            "country": "México",
-            "weight": 1.0,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1581165&episodeid=1750879&eventtype=EQ"
-          },
-          {
-            "id": "EQ|1581160",
-            "title": "Earthquake in South Sandwich Islands Region",
-            "date": "2026-12-05T09:17:40+00:00",
-            "alert_level": "Green",
-            "event_type": "EQ",
-            "country": "South Sandwich Islands Region",
-            "weight": 1.0,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1581160&episodeid=1750872&eventtype=EQ"
           }
         ],
         "retained": false,
-        "source_collected_at": "2026-12-05T20:33:18.452399+00:00"
+        "source_collected_at": "2026-12-06T07:39:07.875301+00:00"
       },
       {
         "id": "eonet_hazard_persistence",
@@ -327,7 +327,7 @@
         "score": 56.0,
         "current_30d_weight": 2267.5,
         "baseline_median": 0.0,
-        "anomaly_z": 2267.48,
+        "anomaly_z": 2267.51,
         "events_considered": 1000,
         "evidence": [
           {
@@ -482,7 +482,7 @@
           }
         ],
         "retained": false,
-        "source_collected_at": "2026-12-05T20:33:23.596393+00:00"
+        "source_collected_at": "2026-12-06T07:39:10.320978+00:00"
       },
       {
         "id": "food_price_pressure",
@@ -543,7 +543,7 @@
           }
         ],
         "retained": false,
-        "source_collected_at": "2026-12-05T20:33:17.806896+00:00"
+        "source_collected_at": "2026-12-06T07:39:06.692931+00:00"
       }
     ],
     "concurrence": {
@@ -577,17 +577,6 @@
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-09-29T22:18:35.695200+00:00",
-        "score": 69.9,
-        "level": "ELEVATED",
-        "components": {
-          "agroclimate_stress": 88.8,
-          "gdacs_impact_pressure": 60.0,
-          "eonet_hazard_persistence": 56.0,
-          "food_price_pressure": 37.9
-        }
-      },
       {
         "timestamp": "2026-09-30T05:36:13.205386+00:00",
         "score": 70.5,
@@ -2556,13 +2545,24 @@
           "eonet_hazard_persistence": 56.0,
           "food_price_pressure": 2.6
         }
+      },
+      {
+        "timestamp": "2026-12-06T07:39:10.406550+00:00",
+        "score": 58.6,
+        "level": "ELEVATED",
+        "components": {
+          "agroclimate_stress": 91.1,
+          "gdacs_impact_pressure": 60.0,
+          "eonet_hazard_persistence": 56.0,
+          "food_price_pressure": 2.6
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
       "power_sentinels": 8,
-      "gdacs_events": 170,
+      "gdacs_events": 169,
       "eonet_events": 1000,
       "fao_latest_month": "2026-11"
     },
@@ -2609,7 +2609,7 @@
     },
     {
       "label": "Hazards Screened",
-      "value": "1170",
+      "value": "1169",
       "delta": "NASA + GDACS"
     },
     {
@@ -2623,7 +2623,7 @@
       "count": 8,
       "cached": false,
       "retained": false,
-      "source_collected_at": "2026-12-05T20:33:19.341645+00:00",
+      "source_collected_at": "2026-12-06T07:39:07.340762+00:00",
       "sentinels": [
         {
           "name": "Sudan grain belt",
@@ -2716,10 +2716,10 @@
       ]
     },
     "gdacs": {
-      "count": 170,
+      "count": 169,
       "cached": false,
       "retained": false,
-      "source_collected_at": "2026-12-05T20:33:18.452399+00:00",
+      "source_collected_at": "2026-12-06T07:39:07.875301+00:00",
       "compact": true,
       "events": [
         {
@@ -2750,7 +2750,7 @@
           "event_type": "WF",
           "country": "Benin, Niger, Burkina Faso",
           "weight": 1.2,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034136&episodeid=17&eventtype=WF"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034136&episodeid=18&eventtype=WF"
         },
         {
           "id": "WF|1034253",
@@ -2790,7 +2790,57 @@
           "event_type": "WF",
           "country": "Ethiopia, South Sudan",
           "weight": 1.1,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034135&episodeid=13&eventtype=WF"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034135&episodeid=14&eventtype=WF"
+        },
+        {
+          "id": "EQ|1581286",
+          "title": "Earthquake in Indonesia",
+          "date": "2026-12-06T06:03:19+00:00",
+          "alert_level": "Green",
+          "event_type": "EQ",
+          "country": "Indonesia",
+          "weight": 1.0,
+          "url": "https://www.gdacs.org/report.aspx?eventid=1581286&episodeid=1751018&eventtype=EQ"
+        },
+        {
+          "id": "TC|1001353",
+          "title": "Tropical Cyclone BERTRAND-27",
+          "date": "2026-12-03T06:00:00+00:00",
+          "alert_level": "Green",
+          "event_type": "TC",
+          "country": "",
+          "weight": 1.0,
+          "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=16&eventtype=TC"
+        },
+        {
+          "id": "EQ|1581275",
+          "title": "Earthquake in Indonesia",
+          "date": "2026-12-05T22:23:46+00:00",
+          "alert_level": "Green",
+          "event_type": "EQ",
+          "country": "Indonesia",
+          "weight": 1.0,
+          "url": "https://www.gdacs.org/report.aspx?eventid=1581275&episodeid=1751004&eventtype=EQ"
+        },
+        {
+          "id": "EQ|1581252",
+          "title": "Earthquake in Peru",
+          "date": "2026-12-05T21:55:39+00:00",
+          "alert_level": "Green",
+          "event_type": "EQ",
+          "country": "Peru",
+          "weight": 1.0,
+          "url": "https://www.gdacs.org/report.aspx?eventid=1581252&episodeid=1750980&eventtype=EQ"
+        },
+        {
+          "id": "EQ|1581228",
+          "title": "Earthquake in Japan",
+          "date": "2026-12-05T20:28:38+00:00",
+          "alert_level": "Green",
+          "event_type": "EQ",
+          "country": "Japan",
+          "weight": 1.0,
+          "url": "https://www.gdacs.org/report.aspx?eventid=1581228&episodeid=1750949&eventtype=EQ"
         },
         {
           "id": "EQ|1581223",
@@ -2801,16 +2851,6 @@
           "country": "South Of Kermadec Islands",
           "weight": 1.0,
           "url": "https://www.gdacs.org/report.aspx?eventid=1581223&episodeid=1750943&eventtype=EQ"
-        },
-        {
-          "id": "TC|1001353",
-          "title": "Tropical Cyclone BERTRAND-27",
-          "date": "2026-12-03T06:00:00+00:00",
-          "alert_level": "Green",
-          "event_type": "TC",
-          "country": "",
-          "weight": 1.0,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=14&eventtype=TC"
         },
         {
           "id": "EQ|1581209",
@@ -2831,46 +2871,6 @@
           "country": "Russia",
           "weight": 1.0,
           "url": "https://www.gdacs.org/report.aspx?eventid=1581190&episodeid=1750924&eventtype=EQ"
-        },
-        {
-          "id": "EQ|1581178",
-          "title": "Earthquake in Indonesia",
-          "date": "2026-12-05T13:06:22+00:00",
-          "alert_level": "Green",
-          "event_type": "EQ",
-          "country": "Indonesia",
-          "weight": 1.0,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1581178&episodeid=1750913&eventtype=EQ"
-        },
-        {
-          "id": "EQ|1581177",
-          "title": "Earthquake in Chile",
-          "date": "2026-12-05T12:46:55+00:00",
-          "alert_level": "Green",
-          "event_type": "EQ",
-          "country": "Chile",
-          "weight": 1.0,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1581177&episodeid=1750892&eventtype=EQ"
-        },
-        {
-          "id": "EQ|1581165",
-          "title": "Earthquake in México",
-          "date": "2026-12-05T10:40:51+00:00",
-          "alert_level": "Green",
-          "event_type": "EQ",
-          "country": "México",
-          "weight": 1.0,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1581165&episodeid=1750879&eventtype=EQ"
-        },
-        {
-          "id": "EQ|1581160",
-          "title": "Earthquake in South Sandwich Islands Region",
-          "date": "2026-12-05T09:17:40+00:00",
-          "alert_level": "Green",
-          "event_type": "EQ",
-          "country": "South Sandwich Islands Region",
-          "weight": 1.0,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1581160&episodeid=1750872&eventtype=EQ"
         }
       ]
     },
@@ -2878,7 +2878,7 @@
       "count": 1000,
       "cached": false,
       "retained": false,
-      "source_collected_at": "2026-12-05T20:33:23.596393+00:00",
+      "source_collected_at": "2026-12-06T07:39:10.320978+00:00",
       "compact": true,
       "events": [
         {
@@ -7025,7 +7025,7 @@
       ],
       "source_url": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv?download=true",
       "cached": false,
-      "source_collected_at": "2026-12-05T20:33:17.806896+00:00"
+      "source_collected_at": "2026-12-06T07:39:06.692931+00:00"
     }
   },
   "events": [
@@ -7090,7 +7090,7 @@
       "event_type": "WF",
       "country": "Benin, Niger, Burkina Faso",
       "weight": 1.2,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034136&episodeid=17&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034136&episodeid=18&eventtype=WF"
     },
     {
       "id": "WF|1034253",
@@ -7130,7 +7130,57 @@
       "event_type": "WF",
       "country": "Ethiopia, South Sudan",
       "weight": 1.1,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034135&episodeid=13&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034135&episodeid=14&eventtype=WF"
+    },
+    {
+      "id": "EQ|1581286",
+      "title": "Earthquake in Indonesia",
+      "date": "2026-12-06T06:03:19+00:00",
+      "alert_level": "Green",
+      "event_type": "EQ",
+      "country": "Indonesia",
+      "weight": 1.0,
+      "url": "https://www.gdacs.org/report.aspx?eventid=1581286&episodeid=1751018&eventtype=EQ"
+    },
+    {
+      "id": "TC|1001353",
+      "title": "Tropical Cyclone BERTRAND-27",
+      "date": "2026-12-03T06:00:00+00:00",
+      "alert_level": "Green",
+      "event_type": "TC",
+      "country": "",
+      "weight": 1.0,
+      "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=16&eventtype=TC"
+    },
+    {
+      "id": "EQ|1581275",
+      "title": "Earthquake in Indonesia",
+      "date": "2026-12-05T22:23:46+00:00",
+      "alert_level": "Green",
+      "event_type": "EQ",
+      "country": "Indonesia",
+      "weight": 1.0,
+      "url": "https://www.gdacs.org/report.aspx?eventid=1581275&episodeid=1751004&eventtype=EQ"
+    },
+    {
+      "id": "EQ|1581252",
+      "title": "Earthquake in Peru",
+      "date": "2026-12-05T21:55:39+00:00",
+      "alert_level": "Green",
+      "event_type": "EQ",
+      "country": "Peru",
+      "weight": 1.0,
+      "url": "https://www.gdacs.org/report.aspx?eventid=1581252&episodeid=1750980&eventtype=EQ"
+    },
+    {
+      "id": "EQ|1581228",
+      "title": "Earthquake in Japan",
+      "date": "2026-12-05T20:28:38+00:00",
+      "alert_level": "Green",
+      "event_type": "EQ",
+      "country": "Japan",
+      "weight": 1.0,
+      "url": "https://www.gdacs.org/report.aspx?eventid=1581228&episodeid=1750949&eventtype=EQ"
     },
     {
       "id": "EQ|1581223",
@@ -7141,16 +7191,6 @@
       "country": "South Of Kermadec Islands",
       "weight": 1.0,
       "url": "https://www.gdacs.org/report.aspx?eventid=1581223&episodeid=1750943&eventtype=EQ"
-    },
-    {
-      "id": "TC|1001353",
-      "title": "Tropical Cyclone BERTRAND-27",
-      "date": "2026-12-03T06:00:00+00:00",
-      "alert_level": "Green",
-      "event_type": "TC",
-      "country": "",
-      "weight": 1.0,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=14&eventtype=TC"
     },
     {
       "id": "EQ|1581209",
@@ -7171,46 +7211,6 @@
       "country": "Russia",
       "weight": 1.0,
       "url": "https://www.gdacs.org/report.aspx?eventid=1581190&episodeid=1750924&eventtype=EQ"
-    },
-    {
-      "id": "EQ|1581178",
-      "title": "Earthquake in Indonesia",
-      "date": "2026-12-05T13:06:22+00:00",
-      "alert_level": "Green",
-      "event_type": "EQ",
-      "country": "Indonesia",
-      "weight": 1.0,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1581178&episodeid=1750913&eventtype=EQ"
-    },
-    {
-      "id": "EQ|1581177",
-      "title": "Earthquake in Chile",
-      "date": "2026-12-05T12:46:55+00:00",
-      "alert_level": "Green",
-      "event_type": "EQ",
-      "country": "Chile",
-      "weight": 1.0,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1581177&episodeid=1750892&eventtype=EQ"
-    },
-    {
-      "id": "EQ|1581165",
-      "title": "Earthquake in México",
-      "date": "2026-12-05T10:40:51+00:00",
-      "alert_level": "Green",
-      "event_type": "EQ",
-      "country": "México",
-      "weight": 1.0,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1581165&episodeid=1750879&eventtype=EQ"
-    },
-    {
-      "id": "EQ|1581160",
-      "title": "Earthquake in South Sandwich Islands Region",
-      "date": "2026-12-05T09:17:40+00:00",
-      "alert_level": "Green",
-      "event_type": "EQ",
-      "country": "South Sandwich Islands Region",
-      "weight": 1.0,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1581160&episodeid=1750872&eventtype=EQ"
     },
     {
       "id": "EONET_26434",
