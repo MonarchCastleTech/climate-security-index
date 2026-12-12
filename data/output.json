@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "climate-security-index",
-    "generated": "2026-12-11T15:12:24.349697+00:00",
+    "generated": "2026-12-12T09:38:53.110024+00:00",
     "mode": "live",
     "sources": [
       "NASA POWER Daily API",
@@ -13,10 +13,10 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-11T15:12:24.073827+00:00",
+    "issued_at": "2026-12-12T09:38:52.921870+00:00",
     "horizon": "0-90 days",
     "classification": "climate-security-pressure-not-conflict-or-famine-probability",
-    "score": 53.6,
+    "score": 53.7,
     "level": "WATCH",
     "confidence": "HIGH",
     "confidence_score": 100.0,
@@ -25,7 +25,7 @@
         "id": "agroclimate_stress",
         "label": "NASA POWER agroclimate stress",
         "available": true,
-        "score": 78.4,
+        "score": 78.5,
         "sentinels_available": 8,
         "sentinels": [
           {
@@ -35,86 +35,86 @@
             "score": 100.0,
             "rain_30d_mm": 0.0,
             "rain_ratio": 0.0,
-            "max_temp_c": 38.3,
-            "heat_anomaly_c": 3.6,
-            "observed_through": "2026-12-09"
+            "max_temp_c": 38.2,
+            "heat_anomaly_c": 3.5,
+            "observed_through": "2026-12-10"
           },
           {
             "name": "Pakistan Indus",
             "lat": 29.0,
             "lon": 70.5,
-            "score": 81.9,
-            "rain_30d_mm": 0.0,
-            "rain_ratio": 0.0,
-            "max_temp_c": 30.2,
-            "heat_anomaly_c": 1.2,
-            "observed_through": "2026-12-09"
+            "score": 75.7,
+            "rain_30d_mm": 0.1,
+            "rain_ratio": 0.06,
+            "max_temp_c": 29.9,
+            "heat_anomaly_c": 1.0,
+            "observed_through": "2026-12-10"
           },
           {
             "name": "Ethiopia lowlands",
             "lat": 8.0,
             "lon": 40.0,
-            "score": 53.3,
-            "rain_30d_mm": 55.2,
-            "rain_ratio": 0.76,
-            "max_temp_c": 25.4,
-            "heat_anomaly_c": 3.6,
-            "observed_through": "2026-12-09"
+            "score": 59.9,
+            "rain_30d_mm": 47.1,
+            "rain_ratio": 0.65,
+            "max_temp_c": 25.3,
+            "heat_anomaly_c": 3.5,
+            "observed_through": "2026-12-10"
           },
           {
             "name": "Central America dry corridor",
             "lat": 14.0,
             "lon": -88.5,
-            "score": 51.6,
-            "rain_30d_mm": 48.3,
-            "rain_ratio": 0.31,
+            "score": 53.5,
+            "rain_30d_mm": 42.8,
+            "rain_ratio": 0.28,
             "max_temp_c": 28.2,
             "heat_anomaly_c": 0.3,
-            "observed_through": "2026-12-09"
+            "observed_through": "2026-12-10"
           },
           {
             "name": "Sahel west",
             "lat": 14.5,
             "lon": -1.5,
-            "score": 14.8,
+            "score": 13.0,
             "rain_30d_mm": 0.0,
             "rain_ratio": 1.0,
-            "max_temp_c": 36.5,
-            "heat_anomaly_c": 1.5,
-            "observed_through": "2026-12-09"
+            "max_temp_c": 36.3,
+            "heat_anomaly_c": 1.3,
+            "observed_through": "2026-12-10"
           },
           {
             "name": "Lake Chad basin",
             "lat": 12.5,
             "lon": 14.5,
-            "score": 13.7,
+            "score": 12.3,
             "rain_30d_mm": 0.0,
             "rain_ratio": 1.0,
-            "max_temp_c": 36.2,
-            "heat_anomaly_c": 1.4,
-            "observed_through": "2026-12-09"
+            "max_temp_c": 36.0,
+            "heat_anomaly_c": 1.2,
+            "observed_through": "2026-12-10"
           },
           {
             "name": "Afghanistan drylands",
             "lat": 34.0,
             "lon": 65.0,
-            "score": 12.5,
-            "rain_30d_mm": 54.7,
-            "rain_ratio": 5.39,
-            "max_temp_c": 9.0,
-            "heat_anomaly_c": 1.3,
-            "observed_through": "2026-12-09"
+            "score": 10.7,
+            "rain_30d_mm": 56.2,
+            "rain_ratio": 5.55,
+            "max_temp_c": 8.6,
+            "heat_anomaly_c": 1.1,
+            "observed_through": "2026-12-10"
           },
           {
             "name": "Somalia pastoral belt",
             "lat": 5.0,
             "lon": 45.3,
             "score": 0.0,
-            "rain_30d_mm": 57.2,
-            "rain_ratio": 1.11,
+            "rain_30d_mm": 56.2,
+            "rain_ratio": 1.09,
             "max_temp_c": 34.2,
-            "heat_anomaly_c": -0.1,
-            "observed_through": "2026-12-09"
+            "heat_anomaly_c": -0.0,
+            "observed_through": "2026-12-10"
           }
         ],
         "evidence": [
@@ -125,96 +125,76 @@
             "score": 100.0,
             "rain_30d_mm": 0.0,
             "rain_ratio": 0.0,
-            "max_temp_c": 38.3,
-            "heat_anomaly_c": 3.6,
-            "observed_through": "2026-12-09"
+            "max_temp_c": 38.2,
+            "heat_anomaly_c": 3.5,
+            "observed_through": "2026-12-10"
           },
           {
             "name": "Pakistan Indus",
             "lat": 29.0,
             "lon": 70.5,
-            "score": 81.9,
-            "rain_30d_mm": 0.0,
-            "rain_ratio": 0.0,
-            "max_temp_c": 30.2,
-            "heat_anomaly_c": 1.2,
-            "observed_through": "2026-12-09"
+            "score": 75.7,
+            "rain_30d_mm": 0.1,
+            "rain_ratio": 0.06,
+            "max_temp_c": 29.9,
+            "heat_anomaly_c": 1.0,
+            "observed_through": "2026-12-10"
           },
           {
             "name": "Ethiopia lowlands",
             "lat": 8.0,
             "lon": 40.0,
-            "score": 53.3,
-            "rain_30d_mm": 55.2,
-            "rain_ratio": 0.76,
-            "max_temp_c": 25.4,
-            "heat_anomaly_c": 3.6,
-            "observed_through": "2026-12-09"
+            "score": 59.9,
+            "rain_30d_mm": 47.1,
+            "rain_ratio": 0.65,
+            "max_temp_c": 25.3,
+            "heat_anomaly_c": 3.5,
+            "observed_through": "2026-12-10"
           }
         ],
         "retained": false,
-        "source_collected_at": "2026-12-11T15:12:20.612963+00:00"
+        "source_collected_at": "2026-12-12T09:38:50.098087+00:00"
       },
       {
         "id": "gdacs_impact_pressure",
         "label": "GDACS multi-hazard impact pressure",
         "available": true,
-        "score": 57.9,
-        "current_30d_weight": 100.8,
+        "score": 58.1,
+        "current_30d_weight": 101.1,
         "baseline_months": 12,
         "baseline_median": 46.2,
-        "anomaly_z": 1.2,
-        "events_considered": 170,
+        "anomaly_z": 1.23,
+        "events_considered": 169,
         "evidence": [
           {
-            "id": "WF|1034279",
+            "id": "WF|1034274",
             "title": "Forest fires in Central African Republic, South Sudan, Sudan",
-            "date": "2026-12-04T00:00:00+00:00",
+            "date": "2026-12-01T00:00:00+00:00",
             "alert_level": "Green",
             "event_type": "WF",
             "country": "Central African Republic, South Sudan, Sudan",
             "weight": 1.2,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034279&episodeid=9&eventtype=WF"
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034274&episodeid=11&eventtype=WF"
           },
           {
-            "id": "WF|1034324",
+            "id": "WF|1034412",
             "title": "Forest fires in Benin, Burkina Faso",
-            "date": "2026-12-05T00:00:00+00:00",
+            "date": "2026-12-06T00:00:00+00:00",
             "alert_level": "Green",
             "event_type": "WF",
             "country": "Benin, Burkina Faso",
             "weight": 1.1,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034324&episodeid=3&eventtype=WF"
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034412&episodeid=1&eventtype=WF"
           },
           {
-            "id": "WF|1034369",
-            "title": "Forest fires in Ethiopia, South Sudan",
-            "date": "2026-12-06T00:00:00+00:00",
-            "alert_level": "Green",
-            "event_type": "WF",
-            "country": "Ethiopia, South Sudan",
-            "weight": 1.1,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034369&episodeid=2&eventtype=WF"
-          },
-          {
-            "id": "WF|1034393",
+            "id": "WF|1034371",
             "title": "Forest fires in South Sudan, Central African Republic",
-            "date": "2026-12-06T00:00:00+00:00",
+            "date": "2026-12-05T00:00:00+00:00",
             "alert_level": "Green",
             "event_type": "WF",
             "country": "South Sudan, Central African Republic",
             "weight": 1.1,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034393&episodeid=1&eventtype=WF"
-          },
-          {
-            "id": "WF|1034271",
-            "title": "Forest fires in South Sudan, Central African Republic",
-            "date": "2026-12-04T00:00:00+00:00",
-            "alert_level": "Green",
-            "event_type": "WF",
-            "country": "South Sudan, Central African Republic",
-            "weight": 1.1,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034271&episodeid=10&eventtype=WF"
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034371&episodeid=3&eventtype=WF"
           },
           {
             "id": "WF|1034292",
@@ -224,37 +204,67 @@
             "event_type": "WF",
             "country": "Central African Republic, Sudan",
             "weight": 1.1,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034292&episodeid=7&eventtype=WF"
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034292&episodeid=8&eventtype=WF"
           },
           {
-            "id": "EQ|1582188",
-            "title": "Earthquake in Rat Islands, Aleutian Islands",
-            "date": "2026-12-11T13:20:00+00:00",
+            "id": "WF|1034324",
+            "title": "Forest fires in Benin, Burkina Faso",
+            "date": "2026-12-05T00:00:00+00:00",
             "alert_level": "Green",
-            "event_type": "EQ",
-            "country": "Rat Islands, Aleutian Islands",
-            "weight": 1.0,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1582188&episodeid=1752013&eventtype=EQ"
+            "event_type": "WF",
+            "country": "Benin, Burkina Faso",
+            "weight": 1.1,
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034324&episodeid=5&eventtype=WF"
           },
           {
-            "id": "EQ|1582186",
-            "title": "Earthquake in Andreanof Islands, Aleutian Is.",
-            "date": "2026-12-11T13:20:00+00:00",
+            "id": "WF|1034373",
+            "title": "Forest fires in South Sudan, Central African Republic",
+            "date": "2026-12-05T00:00:00+00:00",
             "alert_level": "Green",
-            "event_type": "EQ",
-            "country": "Andreanof Islands, Aleutian Is.",
-            "weight": 1.0,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1582186&episodeid=1752010&eventtype=EQ"
+            "event_type": "WF",
+            "country": "South Sudan, Central African Republic",
+            "weight": 1.1,
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034373&episodeid=2&eventtype=WF"
           },
           {
-            "id": "EQ|1582182",
-            "title": "Earthquake in Japan",
-            "date": "2026-12-11T12:58:22+00:00",
+            "id": "WF|1034401",
+            "title": "Forest fires in South Sudan, Ethiopia",
+            "date": "2026-12-08T00:00:00+00:00",
+            "alert_level": "Green",
+            "event_type": "WF",
+            "country": "South Sudan, Ethiopia",
+            "weight": 1.1,
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034401&episodeid=1&eventtype=WF"
+          },
+          {
+            "id": "WF|1034333",
+            "title": "Forest fires in South Sudan, Central African Republic",
+            "date": "2026-11-29T00:00:00+00:00",
+            "alert_level": "Green",
+            "event_type": "WF",
+            "country": "South Sudan, Central African Republic",
+            "weight": 1.1,
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034333&episodeid=3&eventtype=WF"
+          },
+          {
+            "id": "EQ|1582300",
+            "title": "Earthquake in México",
+            "date": "2026-12-12T07:59:20+00:00",
             "alert_level": "Green",
             "event_type": "EQ",
-            "country": "Japan",
+            "country": "México",
             "weight": 1.0,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1582182&episodeid=1752008&eventtype=EQ"
+            "url": "https://www.gdacs.org/report.aspx?eventid=1582300&episodeid=1752132&eventtype=EQ"
+          },
+          {
+            "id": "EQ|1582295",
+            "title": "Earthquake in Azerbaijan",
+            "date": "2026-12-12T07:01:24+00:00",
+            "alert_level": "Green",
+            "event_type": "EQ",
+            "country": "Azerbaijan",
+            "weight": 1.0,
+            "url": "https://www.gdacs.org/report.aspx?eventid=1582295&episodeid=1752140&eventtype=EQ"
           },
           {
             "id": "TC|1001353",
@@ -264,72 +274,72 @@
             "event_type": "TC",
             "country": "",
             "weight": 1.0,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=37&eventtype=TC"
+            "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=40&eventtype=TC"
           },
           {
-            "id": "EQ|1582147",
-            "title": "Earthquake in Japan",
-            "date": "2026-12-11T07:40:24+00:00",
+            "id": "EQ|1582282",
+            "title": "Earthquake in South Of Java, Indonesia",
+            "date": "2026-12-12T03:25:35+00:00",
             "alert_level": "Green",
             "event_type": "EQ",
-            "country": "Japan",
+            "country": "South Of Java, Indonesia",
             "weight": 1.0,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1582147&episodeid=1751978&eventtype=EQ"
+            "url": "https://www.gdacs.org/report.aspx?eventid=1582282&episodeid=1752113&eventtype=EQ"
           },
           {
-            "id": "EQ|1582135",
-            "title": "Earthquake in India",
-            "date": "2026-12-11T05:46:54+00:00",
+            "id": "EQ|1582258",
+            "title": "Earthquake in Indonesia",
+            "date": "2026-12-12T01:20:31+00:00",
             "alert_level": "Green",
             "event_type": "EQ",
-            "country": "India",
+            "country": "Indonesia",
             "weight": 1.0,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1582135&episodeid=1751961&eventtype=EQ"
+            "url": "https://www.gdacs.org/report.aspx?eventid=1582258&episodeid=1752088&eventtype=EQ"
           },
           {
-            "id": "EQ|1582120",
-            "title": "Earthquake in United States",
-            "date": "2026-12-11T05:00:44+00:00",
+            "id": "WF|1034409",
+            "title": "Forest fires in Australia",
+            "date": "2026-12-09T00:00:00+00:00",
             "alert_level": "Green",
-            "event_type": "EQ",
-            "country": "United States",
+            "event_type": "WF",
+            "country": "Australia",
             "weight": 1.0,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1582120&episodeid=1751943&eventtype=EQ"
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034409&episodeid=2&eventtype=WF"
           },
           {
-            "id": "EQ|1582109",
-            "title": "Earthquake in South Of Fiji Islands",
-            "date": "2026-12-11T03:11:20+00:00",
+            "id": "WF|1034410",
+            "title": "Forest fires in Australia",
+            "date": "2026-12-11T00:00:00+00:00",
             "alert_level": "Green",
-            "event_type": "EQ",
-            "country": "South Of Fiji Islands",
+            "event_type": "WF",
+            "country": "Australia",
             "weight": 1.0,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1582109&episodeid=1751926&eventtype=EQ"
-          },
-          {
-            "id": "EQ|1582106",
-            "title": "Earthquake in Solomon Islands",
-            "date": "2026-12-11T02:17:07+00:00",
-            "alert_level": "Green",
-            "event_type": "EQ",
-            "country": "Solomon Islands",
-            "weight": 1.0,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1582106&episodeid=1751922&eventtype=EQ"
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034410&episodeid=1&eventtype=WF"
           }
         ],
         "retained": false,
-        "source_collected_at": "2026-12-11T15:12:20.276399+00:00"
+        "source_collected_at": "2026-12-12T09:38:50.363251+00:00"
       },
       {
         "id": "eonet_hazard_persistence",
         "label": "NASA EONET hazard persistence",
         "available": true,
         "score": 56.0,
-        "current_30d_weight": 1918.6,
+        "current_30d_weight": 2002.6,
         "baseline_median": 0.0,
-        "anomaly_z": 1918.62,
+        "anomaly_z": 2002.62,
         "events_considered": 1000,
         "evidence": [
+          {
+            "id": "EONET_27022",
+            "title": "Wildfire in Central African Republic 1034349",
+            "date": "2026-12-07T19:00:00+00:00",
+            "categories": [
+              "wildfires"
+            ],
+            "weight": 4.1,
+            "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034349"
+          },
           {
             "id": "EONET_26898",
             "title": "Wildfire in Australia 1034241",
@@ -341,26 +351,6 @@
             "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034241"
           },
           {
-            "id": "EONET_26513",
-            "title": "Wildfire in Nigeria 1033886",
-            "date": "2026-11-11T19:00:00+00:00",
-            "categories": [
-              "wildfires"
-            ],
-            "weight": 4.1,
-            "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033886"
-          },
-          {
-            "id": "EONET_26564",
-            "title": "Wildfire in Central African Republic 1033945",
-            "date": "2026-11-11T19:00:00+00:00",
-            "categories": [
-              "wildfires"
-            ],
-            "weight": 4.1,
-            "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033945"
-          },
-          {
             "id": "EONET_26930",
             "title": "Wildfire in Australia 1034280",
             "date": "2026-12-05T19:00:00+00:00",
@@ -369,6 +359,16 @@
             ],
             "weight": 4.0,
             "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034280"
+          },
+          {
+            "id": "EONET_27052",
+            "title": "Wildfire in South Sudan 1034370",
+            "date": "2026-12-04T19:00:00+00:00",
+            "categories": [
+              "wildfires"
+            ],
+            "weight": 4.0,
+            "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034370"
           },
           {
             "id": "EONET_26950",
@@ -482,7 +482,7 @@
           }
         ],
         "retained": false,
-        "source_collected_at": "2026-12-11T15:12:23.998611+00:00"
+        "source_collected_at": "2026-12-12T09:38:52.866348+00:00"
       },
       {
         "id": "food_price_pressure",
@@ -543,7 +543,7 @@
           }
         ],
         "retained": false,
-        "source_collected_at": "2026-12-11T15:12:19.183597+00:00"
+        "source_collected_at": "2026-12-12T09:38:49.269251+00:00"
       }
     ],
     "concurrence": {
@@ -560,13 +560,13 @@
       {
         "id": "agroclimate_stress",
         "title": "NASA POWER agroclimate stress",
-        "score": 78.4,
+        "score": 78.5,
         "level": "SEVERE"
       },
       {
         "id": "gdacs_impact_pressure",
         "title": "GDACS multi-hazard impact pressure",
-        "score": 57.9,
+        "score": 58.1,
         "level": "ELEVATED"
       },
       {
@@ -577,17 +577,6 @@
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-02T22:16:42.257856+00:00",
-        "score": 70.0,
-        "level": "ELEVATED",
-        "components": {
-          "agroclimate_stress": 89.3,
-          "gdacs_impact_pressure": 60.0,
-          "eonet_hazard_persistence": 56.0,
-          "food_price_pressure": 37.9
-        }
-      },
       {
         "timestamp": "2026-10-03T05:21:54.435740+00:00",
         "score": 68.8,
@@ -2556,13 +2545,24 @@
           "eonet_hazard_persistence": 56.0,
           "food_price_pressure": 2.6
         }
+      },
+      {
+        "timestamp": "2026-12-12T09:38:52.921870+00:00",
+        "score": 53.7,
+        "level": "WATCH",
+        "components": {
+          "agroclimate_stress": 78.5,
+          "gdacs_impact_pressure": 58.1,
+          "eonet_hazard_persistence": 56.0,
+          "food_price_pressure": 2.6
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
       "power_sentinels": 8,
-      "gdacs_events": 170,
+      "gdacs_events": 169,
       "eonet_events": 1000,
       "fao_latest_month": "2026-11"
     },
@@ -2599,7 +2599,7 @@
   "stats": [
     {
       "label": "Climate-Security Pressure",
-      "value": "53.6/100",
+      "value": "53.7/100",
       "delta": "WATCH"
     },
     {
@@ -2609,7 +2609,7 @@
     },
     {
       "label": "Hazards Screened",
-      "value": "1170",
+      "value": "1169",
       "delta": "NASA + GDACS"
     },
     {
@@ -2623,7 +2623,7 @@
       "count": 8,
       "cached": false,
       "retained": false,
-      "source_collected_at": "2026-12-11T15:12:20.612963+00:00",
+      "source_collected_at": "2026-12-12T09:38:50.098087+00:00",
       "sentinels": [
         {
           "name": "Sudan grain belt",
@@ -2632,145 +2632,125 @@
           "score": 100.0,
           "rain_30d_mm": 0.0,
           "rain_ratio": 0.0,
-          "max_temp_c": 38.3,
-          "heat_anomaly_c": 3.6,
-          "observed_through": "2026-12-09"
+          "max_temp_c": 38.2,
+          "heat_anomaly_c": 3.5,
+          "observed_through": "2026-12-10"
         },
         {
           "name": "Pakistan Indus",
           "lat": 29.0,
           "lon": 70.5,
-          "score": 81.9,
-          "rain_30d_mm": 0.0,
-          "rain_ratio": 0.0,
-          "max_temp_c": 30.2,
-          "heat_anomaly_c": 1.2,
-          "observed_through": "2026-12-09"
+          "score": 75.7,
+          "rain_30d_mm": 0.1,
+          "rain_ratio": 0.06,
+          "max_temp_c": 29.9,
+          "heat_anomaly_c": 1.0,
+          "observed_through": "2026-12-10"
         },
         {
           "name": "Ethiopia lowlands",
           "lat": 8.0,
           "lon": 40.0,
-          "score": 53.3,
-          "rain_30d_mm": 55.2,
-          "rain_ratio": 0.76,
-          "max_temp_c": 25.4,
-          "heat_anomaly_c": 3.6,
-          "observed_through": "2026-12-09"
+          "score": 59.9,
+          "rain_30d_mm": 47.1,
+          "rain_ratio": 0.65,
+          "max_temp_c": 25.3,
+          "heat_anomaly_c": 3.5,
+          "observed_through": "2026-12-10"
         },
         {
           "name": "Central America dry corridor",
           "lat": 14.0,
           "lon": -88.5,
-          "score": 51.6,
-          "rain_30d_mm": 48.3,
-          "rain_ratio": 0.31,
+          "score": 53.5,
+          "rain_30d_mm": 42.8,
+          "rain_ratio": 0.28,
           "max_temp_c": 28.2,
           "heat_anomaly_c": 0.3,
-          "observed_through": "2026-12-09"
+          "observed_through": "2026-12-10"
         },
         {
           "name": "Sahel west",
           "lat": 14.5,
           "lon": -1.5,
-          "score": 14.8,
+          "score": 13.0,
           "rain_30d_mm": 0.0,
           "rain_ratio": 1.0,
-          "max_temp_c": 36.5,
-          "heat_anomaly_c": 1.5,
-          "observed_through": "2026-12-09"
+          "max_temp_c": 36.3,
+          "heat_anomaly_c": 1.3,
+          "observed_through": "2026-12-10"
         },
         {
           "name": "Lake Chad basin",
           "lat": 12.5,
           "lon": 14.5,
-          "score": 13.7,
+          "score": 12.3,
           "rain_30d_mm": 0.0,
           "rain_ratio": 1.0,
-          "max_temp_c": 36.2,
-          "heat_anomaly_c": 1.4,
-          "observed_through": "2026-12-09"
+          "max_temp_c": 36.0,
+          "heat_anomaly_c": 1.2,
+          "observed_through": "2026-12-10"
         },
         {
           "name": "Afghanistan drylands",
           "lat": 34.0,
           "lon": 65.0,
-          "score": 12.5,
-          "rain_30d_mm": 54.7,
-          "rain_ratio": 5.39,
-          "max_temp_c": 9.0,
-          "heat_anomaly_c": 1.3,
-          "observed_through": "2026-12-09"
+          "score": 10.7,
+          "rain_30d_mm": 56.2,
+          "rain_ratio": 5.55,
+          "max_temp_c": 8.6,
+          "heat_anomaly_c": 1.1,
+          "observed_through": "2026-12-10"
         },
         {
           "name": "Somalia pastoral belt",
           "lat": 5.0,
           "lon": 45.3,
           "score": 0.0,
-          "rain_30d_mm": 57.2,
-          "rain_ratio": 1.11,
+          "rain_30d_mm": 56.2,
+          "rain_ratio": 1.09,
           "max_temp_c": 34.2,
-          "heat_anomaly_c": -0.1,
-          "observed_through": "2026-12-09"
+          "heat_anomaly_c": -0.0,
+          "observed_through": "2026-12-10"
         }
       ]
     },
     "gdacs": {
-      "count": 170,
+      "count": 169,
       "cached": false,
       "retained": false,
-      "source_collected_at": "2026-12-11T15:12:20.276399+00:00",
+      "source_collected_at": "2026-12-12T09:38:50.363251+00:00",
       "compact": true,
       "events": [
         {
-          "id": "WF|1034279",
+          "id": "WF|1034274",
           "title": "Forest fires in Central African Republic, South Sudan, Sudan",
-          "date": "2026-12-04T00:00:00+00:00",
+          "date": "2026-12-01T00:00:00+00:00",
           "alert_level": "Green",
           "event_type": "WF",
           "country": "Central African Republic, South Sudan, Sudan",
           "weight": 1.2,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034279&episodeid=9&eventtype=WF"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034274&episodeid=11&eventtype=WF"
         },
         {
-          "id": "WF|1034324",
+          "id": "WF|1034412",
           "title": "Forest fires in Benin, Burkina Faso",
-          "date": "2026-12-05T00:00:00+00:00",
+          "date": "2026-12-06T00:00:00+00:00",
           "alert_level": "Green",
           "event_type": "WF",
           "country": "Benin, Burkina Faso",
           "weight": 1.1,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034324&episodeid=3&eventtype=WF"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034412&episodeid=1&eventtype=WF"
         },
         {
-          "id": "WF|1034369",
-          "title": "Forest fires in Ethiopia, South Sudan",
-          "date": "2026-12-06T00:00:00+00:00",
-          "alert_level": "Green",
-          "event_type": "WF",
-          "country": "Ethiopia, South Sudan",
-          "weight": 1.1,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034369&episodeid=2&eventtype=WF"
-        },
-        {
-          "id": "WF|1034393",
+          "id": "WF|1034371",
           "title": "Forest fires in South Sudan, Central African Republic",
-          "date": "2026-12-06T00:00:00+00:00",
+          "date": "2026-12-05T00:00:00+00:00",
           "alert_level": "Green",
           "event_type": "WF",
           "country": "South Sudan, Central African Republic",
           "weight": 1.1,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034393&episodeid=1&eventtype=WF"
-        },
-        {
-          "id": "WF|1034271",
-          "title": "Forest fires in South Sudan, Central African Republic",
-          "date": "2026-12-04T00:00:00+00:00",
-          "alert_level": "Green",
-          "event_type": "WF",
-          "country": "South Sudan, Central African Republic",
-          "weight": 1.1,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034271&episodeid=10&eventtype=WF"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034371&episodeid=3&eventtype=WF"
         },
         {
           "id": "WF|1034292",
@@ -2780,37 +2760,67 @@
           "event_type": "WF",
           "country": "Central African Republic, Sudan",
           "weight": 1.1,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034292&episodeid=7&eventtype=WF"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034292&episodeid=8&eventtype=WF"
         },
         {
-          "id": "EQ|1582188",
-          "title": "Earthquake in Rat Islands, Aleutian Islands",
-          "date": "2026-12-11T13:20:00+00:00",
+          "id": "WF|1034324",
+          "title": "Forest fires in Benin, Burkina Faso",
+          "date": "2026-12-05T00:00:00+00:00",
           "alert_level": "Green",
-          "event_type": "EQ",
-          "country": "Rat Islands, Aleutian Islands",
-          "weight": 1.0,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1582188&episodeid=1752013&eventtype=EQ"
+          "event_type": "WF",
+          "country": "Benin, Burkina Faso",
+          "weight": 1.1,
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034324&episodeid=5&eventtype=WF"
         },
         {
-          "id": "EQ|1582186",
-          "title": "Earthquake in Andreanof Islands, Aleutian Is.",
-          "date": "2026-12-11T13:20:00+00:00",
+          "id": "WF|1034373",
+          "title": "Forest fires in South Sudan, Central African Republic",
+          "date": "2026-12-05T00:00:00+00:00",
           "alert_level": "Green",
-          "event_type": "EQ",
-          "country": "Andreanof Islands, Aleutian Is.",
-          "weight": 1.0,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1582186&episodeid=1752010&eventtype=EQ"
+          "event_type": "WF",
+          "country": "South Sudan, Central African Republic",
+          "weight": 1.1,
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034373&episodeid=2&eventtype=WF"
         },
         {
-          "id": "EQ|1582182",
-          "title": "Earthquake in Japan",
-          "date": "2026-12-11T12:58:22+00:00",
+          "id": "WF|1034401",
+          "title": "Forest fires in South Sudan, Ethiopia",
+          "date": "2026-12-08T00:00:00+00:00",
+          "alert_level": "Green",
+          "event_type": "WF",
+          "country": "South Sudan, Ethiopia",
+          "weight": 1.1,
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034401&episodeid=1&eventtype=WF"
+        },
+        {
+          "id": "WF|1034333",
+          "title": "Forest fires in South Sudan, Central African Republic",
+          "date": "2026-11-29T00:00:00+00:00",
+          "alert_level": "Green",
+          "event_type": "WF",
+          "country": "South Sudan, Central African Republic",
+          "weight": 1.1,
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034333&episodeid=3&eventtype=WF"
+        },
+        {
+          "id": "EQ|1582300",
+          "title": "Earthquake in México",
+          "date": "2026-12-12T07:59:20+00:00",
           "alert_level": "Green",
           "event_type": "EQ",
-          "country": "Japan",
+          "country": "México",
           "weight": 1.0,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1582182&episodeid=1752008&eventtype=EQ"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1582300&episodeid=1752132&eventtype=EQ"
+        },
+        {
+          "id": "EQ|1582295",
+          "title": "Earthquake in Azerbaijan",
+          "date": "2026-12-12T07:01:24+00:00",
+          "alert_level": "Green",
+          "event_type": "EQ",
+          "country": "Azerbaijan",
+          "weight": 1.0,
+          "url": "https://www.gdacs.org/report.aspx?eventid=1582295&episodeid=1752140&eventtype=EQ"
         },
         {
           "id": "TC|1001353",
@@ -2820,57 +2830,47 @@
           "event_type": "TC",
           "country": "",
           "weight": 1.0,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=37&eventtype=TC"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=40&eventtype=TC"
         },
         {
-          "id": "EQ|1582147",
-          "title": "Earthquake in Japan",
-          "date": "2026-12-11T07:40:24+00:00",
+          "id": "EQ|1582282",
+          "title": "Earthquake in South Of Java, Indonesia",
+          "date": "2026-12-12T03:25:35+00:00",
           "alert_level": "Green",
           "event_type": "EQ",
-          "country": "Japan",
+          "country": "South Of Java, Indonesia",
           "weight": 1.0,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1582147&episodeid=1751978&eventtype=EQ"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1582282&episodeid=1752113&eventtype=EQ"
         },
         {
-          "id": "EQ|1582135",
-          "title": "Earthquake in India",
-          "date": "2026-12-11T05:46:54+00:00",
+          "id": "EQ|1582258",
+          "title": "Earthquake in Indonesia",
+          "date": "2026-12-12T01:20:31+00:00",
           "alert_level": "Green",
           "event_type": "EQ",
-          "country": "India",
+          "country": "Indonesia",
           "weight": 1.0,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1582135&episodeid=1751961&eventtype=EQ"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1582258&episodeid=1752088&eventtype=EQ"
         },
         {
-          "id": "EQ|1582120",
-          "title": "Earthquake in United States",
-          "date": "2026-12-11T05:00:44+00:00",
+          "id": "WF|1034409",
+          "title": "Forest fires in Australia",
+          "date": "2026-12-09T00:00:00+00:00",
           "alert_level": "Green",
-          "event_type": "EQ",
-          "country": "United States",
+          "event_type": "WF",
+          "country": "Australia",
           "weight": 1.0,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1582120&episodeid=1751943&eventtype=EQ"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034409&episodeid=2&eventtype=WF"
         },
         {
-          "id": "EQ|1582109",
-          "title": "Earthquake in South Of Fiji Islands",
-          "date": "2026-12-11T03:11:20+00:00",
+          "id": "WF|1034410",
+          "title": "Forest fires in Australia",
+          "date": "2026-12-11T00:00:00+00:00",
           "alert_level": "Green",
-          "event_type": "EQ",
-          "country": "South Of Fiji Islands",
+          "event_type": "WF",
+          "country": "Australia",
           "weight": 1.0,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1582109&episodeid=1751926&eventtype=EQ"
-        },
-        {
-          "id": "EQ|1582106",
-          "title": "Earthquake in Solomon Islands",
-          "date": "2026-12-11T02:17:07+00:00",
-          "alert_level": "Green",
-          "event_type": "EQ",
-          "country": "Solomon Islands",
-          "weight": 1.0,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1582106&episodeid=1751922&eventtype=EQ"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034410&episodeid=1&eventtype=WF"
         }
       ]
     },
@@ -2878,9 +2878,19 @@
       "count": 1000,
       "cached": false,
       "retained": false,
-      "source_collected_at": "2026-12-11T15:12:23.998611+00:00",
+      "source_collected_at": "2026-12-12T09:38:52.866348+00:00",
       "compact": true,
       "events": [
+        {
+          "id": "EONET_27022",
+          "title": "Wildfire in Central African Republic 1034349",
+          "date": "2026-12-07T19:00:00+00:00",
+          "categories": [
+            "wildfires"
+          ],
+          "weight": 4.1,
+          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034349"
+        },
         {
           "id": "EONET_26898",
           "title": "Wildfire in Australia 1034241",
@@ -2892,26 +2902,6 @@
           "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034241"
         },
         {
-          "id": "EONET_26513",
-          "title": "Wildfire in Nigeria 1033886",
-          "date": "2026-11-11T19:00:00+00:00",
-          "categories": [
-            "wildfires"
-          ],
-          "weight": 4.1,
-          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033886"
-        },
-        {
-          "id": "EONET_26564",
-          "title": "Wildfire in Central African Republic 1033945",
-          "date": "2026-11-11T19:00:00+00:00",
-          "categories": [
-            "wildfires"
-          ],
-          "weight": 4.1,
-          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033945"
-        },
-        {
           "id": "EONET_26930",
           "title": "Wildfire in Australia 1034280",
           "date": "2026-12-05T19:00:00+00:00",
@@ -2920,6 +2910,16 @@
           ],
           "weight": 4.0,
           "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034280"
+        },
+        {
+          "id": "EONET_27052",
+          "title": "Wildfire in South Sudan 1034370",
+          "date": "2026-12-04T19:00:00+00:00",
+          "categories": [
+            "wildfires"
+          ],
+          "weight": 4.0,
+          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034370"
         },
         {
           "id": "EONET_26950",
@@ -7025,7 +7025,7 @@
       ],
       "source_url": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv?download=true",
       "cached": false,
-      "source_collected_at": "2026-12-11T15:12:19.183597+00:00"
+      "source_collected_at": "2026-12-12T09:38:49.269251+00:00"
     }
   },
   "events": [
@@ -7036,81 +7036,61 @@
       "score": 100.0,
       "rain_30d_mm": 0.0,
       "rain_ratio": 0.0,
-      "max_temp_c": 38.3,
-      "heat_anomaly_c": 3.6,
-      "observed_through": "2026-12-09"
+      "max_temp_c": 38.2,
+      "heat_anomaly_c": 3.5,
+      "observed_through": "2026-12-10"
     },
     {
       "name": "Pakistan Indus",
       "lat": 29.0,
       "lon": 70.5,
-      "score": 81.9,
-      "rain_30d_mm": 0.0,
-      "rain_ratio": 0.0,
-      "max_temp_c": 30.2,
-      "heat_anomaly_c": 1.2,
-      "observed_through": "2026-12-09"
+      "score": 75.7,
+      "rain_30d_mm": 0.1,
+      "rain_ratio": 0.06,
+      "max_temp_c": 29.9,
+      "heat_anomaly_c": 1.0,
+      "observed_through": "2026-12-10"
     },
     {
       "name": "Ethiopia lowlands",
       "lat": 8.0,
       "lon": 40.0,
-      "score": 53.3,
-      "rain_30d_mm": 55.2,
-      "rain_ratio": 0.76,
-      "max_temp_c": 25.4,
-      "heat_anomaly_c": 3.6,
-      "observed_through": "2026-12-09"
+      "score": 59.9,
+      "rain_30d_mm": 47.1,
+      "rain_ratio": 0.65,
+      "max_temp_c": 25.3,
+      "heat_anomaly_c": 3.5,
+      "observed_through": "2026-12-10"
     },
     {
-      "id": "WF|1034279",
+      "id": "WF|1034274",
       "title": "Forest fires in Central African Republic, South Sudan, Sudan",
-      "date": "2026-12-04T00:00:00+00:00",
+      "date": "2026-12-01T00:00:00+00:00",
       "alert_level": "Green",
       "event_type": "WF",
       "country": "Central African Republic, South Sudan, Sudan",
       "weight": 1.2,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034279&episodeid=9&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034274&episodeid=11&eventtype=WF"
     },
     {
-      "id": "WF|1034324",
+      "id": "WF|1034412",
       "title": "Forest fires in Benin, Burkina Faso",
-      "date": "2026-12-05T00:00:00+00:00",
+      "date": "2026-12-06T00:00:00+00:00",
       "alert_level": "Green",
       "event_type": "WF",
       "country": "Benin, Burkina Faso",
       "weight": 1.1,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034324&episodeid=3&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034412&episodeid=1&eventtype=WF"
     },
     {
-      "id": "WF|1034369",
-      "title": "Forest fires in Ethiopia, South Sudan",
-      "date": "2026-12-06T00:00:00+00:00",
-      "alert_level": "Green",
-      "event_type": "WF",
-      "country": "Ethiopia, South Sudan",
-      "weight": 1.1,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034369&episodeid=2&eventtype=WF"
-    },
-    {
-      "id": "WF|1034393",
+      "id": "WF|1034371",
       "title": "Forest fires in South Sudan, Central African Republic",
-      "date": "2026-12-06T00:00:00+00:00",
+      "date": "2026-12-05T00:00:00+00:00",
       "alert_level": "Green",
       "event_type": "WF",
       "country": "South Sudan, Central African Republic",
       "weight": 1.1,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034393&episodeid=1&eventtype=WF"
-    },
-    {
-      "id": "WF|1034271",
-      "title": "Forest fires in South Sudan, Central African Republic",
-      "date": "2026-12-04T00:00:00+00:00",
-      "alert_level": "Green",
-      "event_type": "WF",
-      "country": "South Sudan, Central African Republic",
-      "weight": 1.1,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034271&episodeid=10&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034371&episodeid=3&eventtype=WF"
     },
     {
       "id": "WF|1034292",
@@ -7120,37 +7100,67 @@
       "event_type": "WF",
       "country": "Central African Republic, Sudan",
       "weight": 1.1,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034292&episodeid=7&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034292&episodeid=8&eventtype=WF"
     },
     {
-      "id": "EQ|1582188",
-      "title": "Earthquake in Rat Islands, Aleutian Islands",
-      "date": "2026-12-11T13:20:00+00:00",
+      "id": "WF|1034324",
+      "title": "Forest fires in Benin, Burkina Faso",
+      "date": "2026-12-05T00:00:00+00:00",
       "alert_level": "Green",
-      "event_type": "EQ",
-      "country": "Rat Islands, Aleutian Islands",
-      "weight": 1.0,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1582188&episodeid=1752013&eventtype=EQ"
+      "event_type": "WF",
+      "country": "Benin, Burkina Faso",
+      "weight": 1.1,
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034324&episodeid=5&eventtype=WF"
     },
     {
-      "id": "EQ|1582186",
-      "title": "Earthquake in Andreanof Islands, Aleutian Is.",
-      "date": "2026-12-11T13:20:00+00:00",
+      "id": "WF|1034373",
+      "title": "Forest fires in South Sudan, Central African Republic",
+      "date": "2026-12-05T00:00:00+00:00",
       "alert_level": "Green",
-      "event_type": "EQ",
-      "country": "Andreanof Islands, Aleutian Is.",
-      "weight": 1.0,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1582186&episodeid=1752010&eventtype=EQ"
+      "event_type": "WF",
+      "country": "South Sudan, Central African Republic",
+      "weight": 1.1,
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034373&episodeid=2&eventtype=WF"
     },
     {
-      "id": "EQ|1582182",
-      "title": "Earthquake in Japan",
-      "date": "2026-12-11T12:58:22+00:00",
+      "id": "WF|1034401",
+      "title": "Forest fires in South Sudan, Ethiopia",
+      "date": "2026-12-08T00:00:00+00:00",
+      "alert_level": "Green",
+      "event_type": "WF",
+      "country": "South Sudan, Ethiopia",
+      "weight": 1.1,
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034401&episodeid=1&eventtype=WF"
+    },
+    {
+      "id": "WF|1034333",
+      "title": "Forest fires in South Sudan, Central African Republic",
+      "date": "2026-11-29T00:00:00+00:00",
+      "alert_level": "Green",
+      "event_type": "WF",
+      "country": "South Sudan, Central African Republic",
+      "weight": 1.1,
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034333&episodeid=3&eventtype=WF"
+    },
+    {
+      "id": "EQ|1582300",
+      "title": "Earthquake in México",
+      "date": "2026-12-12T07:59:20+00:00",
       "alert_level": "Green",
       "event_type": "EQ",
-      "country": "Japan",
+      "country": "México",
       "weight": 1.0,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1582182&episodeid=1752008&eventtype=EQ"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1582300&episodeid=1752132&eventtype=EQ"
+    },
+    {
+      "id": "EQ|1582295",
+      "title": "Earthquake in Azerbaijan",
+      "date": "2026-12-12T07:01:24+00:00",
+      "alert_level": "Green",
+      "event_type": "EQ",
+      "country": "Azerbaijan",
+      "weight": 1.0,
+      "url": "https://www.gdacs.org/report.aspx?eventid=1582295&episodeid=1752140&eventtype=EQ"
     },
     {
       "id": "TC|1001353",
@@ -7160,57 +7170,57 @@
       "event_type": "TC",
       "country": "",
       "weight": 1.0,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=37&eventtype=TC"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=40&eventtype=TC"
     },
     {
-      "id": "EQ|1582147",
-      "title": "Earthquake in Japan",
-      "date": "2026-12-11T07:40:24+00:00",
+      "id": "EQ|1582282",
+      "title": "Earthquake in South Of Java, Indonesia",
+      "date": "2026-12-12T03:25:35+00:00",
       "alert_level": "Green",
       "event_type": "EQ",
-      "country": "Japan",
+      "country": "South Of Java, Indonesia",
       "weight": 1.0,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1582147&episodeid=1751978&eventtype=EQ"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1582282&episodeid=1752113&eventtype=EQ"
     },
     {
-      "id": "EQ|1582135",
-      "title": "Earthquake in India",
-      "date": "2026-12-11T05:46:54+00:00",
+      "id": "EQ|1582258",
+      "title": "Earthquake in Indonesia",
+      "date": "2026-12-12T01:20:31+00:00",
       "alert_level": "Green",
       "event_type": "EQ",
-      "country": "India",
+      "country": "Indonesia",
       "weight": 1.0,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1582135&episodeid=1751961&eventtype=EQ"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1582258&episodeid=1752088&eventtype=EQ"
     },
     {
-      "id": "EQ|1582120",
-      "title": "Earthquake in United States",
-      "date": "2026-12-11T05:00:44+00:00",
+      "id": "WF|1034409",
+      "title": "Forest fires in Australia",
+      "date": "2026-12-09T00:00:00+00:00",
       "alert_level": "Green",
-      "event_type": "EQ",
-      "country": "United States",
+      "event_type": "WF",
+      "country": "Australia",
       "weight": 1.0,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1582120&episodeid=1751943&eventtype=EQ"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034409&episodeid=2&eventtype=WF"
     },
     {
-      "id": "EQ|1582109",
-      "title": "Earthquake in South Of Fiji Islands",
-      "date": "2026-12-11T03:11:20+00:00",
+      "id": "WF|1034410",
+      "title": "Forest fires in Australia",
+      "date": "2026-12-11T00:00:00+00:00",
       "alert_level": "Green",
-      "event_type": "EQ",
-      "country": "South Of Fiji Islands",
+      "event_type": "WF",
+      "country": "Australia",
       "weight": 1.0,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1582109&episodeid=1751926&eventtype=EQ"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034410&episodeid=1&eventtype=WF"
     },
     {
-      "id": "EQ|1582106",
-      "title": "Earthquake in Solomon Islands",
-      "date": "2026-12-11T02:17:07+00:00",
-      "alert_level": "Green",
-      "event_type": "EQ",
-      "country": "Solomon Islands",
-      "weight": 1.0,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1582106&episodeid=1751922&eventtype=EQ"
+      "id": "EONET_27022",
+      "title": "Wildfire in Central African Republic 1034349",
+      "date": "2026-12-07T19:00:00+00:00",
+      "categories": [
+        "wildfires"
+      ],
+      "weight": 4.1,
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034349"
     },
     {
       "id": "EONET_26898",
@@ -7223,26 +7233,6 @@
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034241"
     },
     {
-      "id": "EONET_26513",
-      "title": "Wildfire in Nigeria 1033886",
-      "date": "2026-11-11T19:00:00+00:00",
-      "categories": [
-        "wildfires"
-      ],
-      "weight": 4.1,
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033886"
-    },
-    {
-      "id": "EONET_26564",
-      "title": "Wildfire in Central African Republic 1033945",
-      "date": "2026-11-11T19:00:00+00:00",
-      "categories": [
-        "wildfires"
-      ],
-      "weight": 4.1,
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033945"
-    },
-    {
       "id": "EONET_26930",
       "title": "Wildfire in Australia 1034280",
       "date": "2026-12-05T19:00:00+00:00",
@@ -7251,6 +7241,16 @@
       ],
       "weight": 4.0,
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034280"
+    },
+    {
+      "id": "EONET_27052",
+      "title": "Wildfire in South Sudan 1034370",
+      "date": "2026-12-04T19:00:00+00:00",
+      "categories": [
+        "wildfires"
+      ],
+      "weight": 4.0,
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034370"
     },
     {
       "id": "EONET_26950",
