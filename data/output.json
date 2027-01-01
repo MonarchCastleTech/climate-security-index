@@ -1,8 +1,8 @@
 {
   "meta": {
     "project": "climate-security-index",
-    "generated": "2027-01-01T07:00:17.098262+00:00",
-    "mode": "partial",
+    "generated": "2027-01-01T19:55:09.272709+00:00",
+    "mode": "live",
     "sources": [
       "NASA POWER Daily API",
       "NASA EONET v3",
@@ -13,13 +13,13 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2027-01-01T07:00:16.922612+00:00",
+    "issued_at": "2027-01-01T19:55:09.074698+00:00",
     "horizon": "0-90 days",
     "classification": "climate-security-pressure-not-conflict-or-famine-probability",
     "score": 45.9,
     "level": "WATCH",
     "confidence": "HIGH",
-    "confidence_score": 93.2,
+    "confidence_score": 100.0,
     "components": [
       {
         "id": "agroclimate_stress",
@@ -153,17 +153,17 @@
           }
         ],
         "retained": false,
-        "source_collected_at": "2027-01-01T06:59:32.578881+00:00"
+        "source_collected_at": "2027-01-01T19:55:06.022920+00:00"
       },
       {
         "id": "gdacs_impact_pressure",
         "label": "GDACS multi-hazard impact pressure",
         "available": true,
         "score": 60.0,
-        "current_30d_weight": 113.6,
+        "current_30d_weight": 110.9,
         "baseline_months": 12,
         "baseline_median": 35.0,
-        "anomaly_z": 2.39,
+        "anomaly_z": 2.23,
         "events_considered": 170,
         "evidence": [
           {
@@ -187,44 +187,34 @@
             "url": "https://www.gdacs.org/report.aspx?eventid=1583419&episodeid=1753424&eventtype=EQ"
           },
           {
-            "id": "WF|1034817",
+            "id": "WF|1034829",
             "title": "Forest fires in South Sudan, Central African Republic",
-            "date": "2026-12-30T00:00:00+00:00",
+            "date": "2026-12-29T00:00:00+00:00",
             "alert_level": "Green",
             "event_type": "WF",
             "country": "South Sudan, Central African Republic",
             "weight": 1.1,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034817&episodeid=1&eventtype=WF"
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034829&episodeid=1&eventtype=WF"
           },
           {
-            "id": "WF|1034820",
+            "id": "WF|1034830",
+            "title": "Forest fires in South Sudan, Central African Republic",
+            "date": "2026-12-27T00:00:00+00:00",
+            "alert_level": "Green",
+            "event_type": "WF",
+            "country": "South Sudan, Central African Republic",
+            "weight": 1.1,
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034830&episodeid=1&eventtype=WF"
+          },
+          {
+            "id": "WF|1034834",
             "title": "Forest fires in Ethiopia, South Sudan",
-            "date": "2026-12-20T00:00:00+00:00",
+            "date": "2026-12-21T00:00:00+00:00",
             "alert_level": "Green",
             "event_type": "WF",
             "country": "Ethiopia, South Sudan",
             "weight": 1.1,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034820&episodeid=1&eventtype=WF"
-          },
-          {
-            "id": "WF|1034724",
-            "title": "Forest fires in South Sudan, Central African Republic",
-            "date": "2026-12-20T00:00:00+00:00",
-            "alert_level": "Green",
-            "event_type": "WF",
-            "country": "South Sudan, Central African Republic",
-            "weight": 1.1,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034724&episodeid=13&eventtype=WF"
-          },
-          {
-            "id": "WF|1034764",
-            "title": "Forest fires in South Sudan, Central African Republic",
-            "date": "2026-12-23T00:00:00+00:00",
-            "alert_level": "Green",
-            "event_type": "WF",
-            "country": "South Sudan, Central African Republic",
-            "weight": 1.1,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034764&episodeid=10&eventtype=WF"
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034834&episodeid=1&eventtype=WF"
           },
           {
             "id": "WF|1034772",
@@ -234,7 +224,7 @@
             "event_type": "WF",
             "country": "South Sudan, Central African Republic",
             "weight": 1.1,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034772&episodeid=9&eventtype=WF"
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034772&episodeid=11&eventtype=WF"
           },
           {
             "id": "WF|1034773",
@@ -244,7 +234,7 @@
             "event_type": "WF",
             "country": "Ethiopia, South Sudan",
             "weight": 1.1,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034773&episodeid=7&eventtype=WF"
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034773&episodeid=9&eventtype=WF"
           },
           {
             "id": "WF|1034788",
@@ -254,7 +244,17 @@
             "event_type": "WF",
             "country": "South Sudan, Central African Republic",
             "weight": 1.1,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034788&episodeid=5&eventtype=WF"
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034788&episodeid=6&eventtype=WF"
+          },
+          {
+            "id": "WF|1034802",
+            "title": "Forest fires in Ethiopia, South Sudan",
+            "date": "2026-12-24T00:00:00+00:00",
+            "alert_level": "Green",
+            "event_type": "WF",
+            "country": "Ethiopia, South Sudan",
+            "weight": 1.1,
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034802&episodeid=6&eventtype=WF"
           },
           {
             "id": "WF|1034799",
@@ -264,7 +264,37 @@
             "event_type": "WF",
             "country": "Central African Republic, South Sudan",
             "weight": 1.1,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034799&episodeid=4&eventtype=WF"
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034799&episodeid=5&eventtype=WF"
+          },
+          {
+            "id": "WF|1034817",
+            "title": "Forest fires in South Sudan, Central African Republic",
+            "date": "2026-12-30T00:00:00+00:00",
+            "alert_level": "Green",
+            "event_type": "WF",
+            "country": "South Sudan, Central African Republic",
+            "weight": 1.1,
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034817&episodeid=3&eventtype=WF"
+          },
+          {
+            "id": "WF|1034820",
+            "title": "Forest fires in Ethiopia, South Sudan",
+            "date": "2026-12-20T00:00:00+00:00",
+            "alert_level": "Green",
+            "event_type": "WF",
+            "country": "Ethiopia, South Sudan",
+            "weight": 1.1,
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034820&episodeid=2&eventtype=WF"
+          },
+          {
+            "id": "WF|1034825",
+            "title": "Forest fires in Ghana, Burkina Faso",
+            "date": "2026-12-24T00:00:00+00:00",
+            "alert_level": "Green",
+            "event_type": "WF",
+            "country": "Ghana, Burkina Faso",
+            "weight": 1.1,
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034825&episodeid=2&eventtype=WF"
           },
           {
             "id": "WF|1034800",
@@ -277,57 +307,27 @@
             "url": "https://www.gdacs.org/report.aspx?eventid=1034800&episodeid=3&eventtype=WF"
           },
           {
-            "id": "WF|1034802",
-            "title": "Forest fires in Ethiopia, South Sudan",
-            "date": "2026-12-24T00:00:00+00:00",
-            "alert_level": "Green",
-            "event_type": "WF",
-            "country": "Ethiopia, South Sudan",
-            "weight": 1.1,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034802&episodeid=5&eventtype=WF"
-          },
-          {
-            "id": "WF|1034791",
-            "title": "Forest fires in South Sudan, Central African Republic",
-            "date": "2026-12-24T00:00:00+00:00",
-            "alert_level": "Green",
-            "event_type": "WF",
-            "country": "South Sudan, Central African Republic",
-            "weight": 1.1,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034791&episodeid=3&eventtype=WF"
-          },
-          {
-            "id": "WF|1034809",
-            "title": "Forest fires in Central African Republic, Chad",
-            "date": "2026-12-17T00:00:00+00:00",
-            "alert_level": "Green",
-            "event_type": "WF",
-            "country": "Central African Republic, Chad",
-            "weight": 1.1,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034809&episodeid=1&eventtype=WF"
-          },
-          {
-            "id": "WF|1034792",
+            "id": "WF|1034764",
             "title": "Forest fires in South Sudan, Central African Republic",
             "date": "2026-12-23T00:00:00+00:00",
             "alert_level": "Green",
             "event_type": "WF",
             "country": "South Sudan, Central African Republic",
             "weight": 1.1,
-            "url": "https://www.gdacs.org/report.aspx?eventid=1034792&episodeid=1&eventtype=WF"
+            "url": "https://www.gdacs.org/report.aspx?eventid=1034764&episodeid=10&eventtype=WF"
           }
         ],
-        "retained": true,
-        "source_collected_at": "2026-12-31T19:53:41.612879+00:00"
+        "retained": false,
+        "source_collected_at": "2027-01-01T19:55:06.041414+00:00"
       },
       {
         "id": "eonet_hazard_persistence",
         "label": "NASA EONET hazard persistence",
         "available": true,
         "score": 56.0,
-        "current_30d_weight": 2149.8,
+        "current_30d_weight": 2112.1,
         "baseline_median": 0.0,
-        "anomaly_z": 2149.79,
+        "anomaly_z": 2112.06,
         "events_considered": 1000,
         "evidence": [
           {
@@ -431,6 +431,16 @@
             "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770"
           },
           {
+            "id": "EONET_27534",
+            "title": "Wildfire in Ghana, Burkina Faso 1034825",
+            "date": "2026-12-23T19:00:00+00:00",
+            "categories": [
+              "wildfires"
+            ],
+            "weight": 4.0,
+            "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034825"
+          },
+          {
             "id": "EONET_27428",
             "title": "Wildfire in Central African Republic 1034731",
             "date": "2026-12-17T19:00:00+00:00",
@@ -469,20 +479,10 @@
             ],
             "weight": 4.0,
             "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034532"
-          },
-          {
-            "id": "EONET_27266",
-            "title": "Wildfire in South Sudan, Central African Republic 1034573",
-            "date": "2026-12-14T19:00:00+00:00",
-            "categories": [
-              "wildfires"
-            ],
-            "weight": 4.0,
-            "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034573"
           }
         ],
-        "retained": true,
-        "source_collected_at": "2026-12-31T19:53:44.483254+00:00"
+        "retained": false,
+        "source_collected_at": "2027-01-01T19:55:08.973929+00:00"
       },
       {
         "id": "food_price_pressure",
@@ -543,7 +543,7 @@
           }
         ],
         "retained": false,
-        "source_collected_at": "2027-01-01T06:59:31.788971+00:00"
+        "source_collected_at": "2027-01-01T19:55:05.005306+00:00"
       }
     ],
     "concurrence": {
@@ -577,17 +577,6 @@
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-18T04:38:19.755936+00:00",
-        "score": 63.8,
-        "level": "ELEVATED",
-        "components": {
-          "agroclimate_stress": 71.4,
-          "gdacs_impact_pressure": 60.0,
-          "eonet_hazard_persistence": 56.0,
-          "food_price_pressure": 37.9
-        }
-      },
       {
         "timestamp": "2026-10-18T11:10:50.863530+00:00",
         "score": 63.8,
@@ -2556,14 +2545,22 @@
           "eonet_hazard_persistence": 56.0,
           "food_price_pressure": 2.6
         }
+      },
+      {
+        "timestamp": "2027-01-01T19:55:09.074698+00:00",
+        "score": 45.9,
+        "level": "WATCH",
+        "components": {
+          "agroclimate_stress": 54.9,
+          "gdacs_impact_pressure": 60.0,
+          "eonet_hazard_persistence": 56.0,
+          "food_price_pressure": 2.6
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
-      "retained_components": [
-        "gdacs_impact_pressure",
-        "eonet_hazard_persistence"
-      ],
+      "retained_components": [],
       "power_sentinels": 8,
       "gdacs_events": 170,
       "eonet_events": 1000,
@@ -2626,7 +2623,7 @@
       "count": 8,
       "cached": false,
       "retained": false,
-      "source_collected_at": "2027-01-01T06:59:32.578881+00:00",
+      "source_collected_at": "2027-01-01T19:55:06.022920+00:00",
       "sentinels": [
         {
           "name": "Central America dry corridor",
@@ -2720,9 +2717,9 @@
     },
     "gdacs": {
       "count": 170,
-      "cached": true,
+      "cached": false,
       "retained": false,
-      "source_collected_at": "2026-12-31T19:53:41.612879+00:00",
+      "source_collected_at": "2027-01-01T19:55:06.041414+00:00",
       "compact": true,
       "events": [
         {
@@ -2746,44 +2743,34 @@
           "url": "https://www.gdacs.org/report.aspx?eventid=1583419&episodeid=1753424&eventtype=EQ"
         },
         {
-          "id": "WF|1034817",
+          "id": "WF|1034829",
           "title": "Forest fires in South Sudan, Central African Republic",
-          "date": "2026-12-30T00:00:00+00:00",
+          "date": "2026-12-29T00:00:00+00:00",
           "alert_level": "Green",
           "event_type": "WF",
           "country": "South Sudan, Central African Republic",
           "weight": 1.1,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034817&episodeid=1&eventtype=WF"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034829&episodeid=1&eventtype=WF"
         },
         {
-          "id": "WF|1034820",
+          "id": "WF|1034830",
+          "title": "Forest fires in South Sudan, Central African Republic",
+          "date": "2026-12-27T00:00:00+00:00",
+          "alert_level": "Green",
+          "event_type": "WF",
+          "country": "South Sudan, Central African Republic",
+          "weight": 1.1,
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034830&episodeid=1&eventtype=WF"
+        },
+        {
+          "id": "WF|1034834",
           "title": "Forest fires in Ethiopia, South Sudan",
-          "date": "2026-12-20T00:00:00+00:00",
+          "date": "2026-12-21T00:00:00+00:00",
           "alert_level": "Green",
           "event_type": "WF",
           "country": "Ethiopia, South Sudan",
           "weight": 1.1,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034820&episodeid=1&eventtype=WF"
-        },
-        {
-          "id": "WF|1034724",
-          "title": "Forest fires in South Sudan, Central African Republic",
-          "date": "2026-12-20T00:00:00+00:00",
-          "alert_level": "Green",
-          "event_type": "WF",
-          "country": "South Sudan, Central African Republic",
-          "weight": 1.1,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034724&episodeid=13&eventtype=WF"
-        },
-        {
-          "id": "WF|1034764",
-          "title": "Forest fires in South Sudan, Central African Republic",
-          "date": "2026-12-23T00:00:00+00:00",
-          "alert_level": "Green",
-          "event_type": "WF",
-          "country": "South Sudan, Central African Republic",
-          "weight": 1.1,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034764&episodeid=10&eventtype=WF"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034834&episodeid=1&eventtype=WF"
         },
         {
           "id": "WF|1034772",
@@ -2793,7 +2780,7 @@
           "event_type": "WF",
           "country": "South Sudan, Central African Republic",
           "weight": 1.1,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034772&episodeid=9&eventtype=WF"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034772&episodeid=11&eventtype=WF"
         },
         {
           "id": "WF|1034773",
@@ -2803,7 +2790,7 @@
           "event_type": "WF",
           "country": "Ethiopia, South Sudan",
           "weight": 1.1,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034773&episodeid=7&eventtype=WF"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034773&episodeid=9&eventtype=WF"
         },
         {
           "id": "WF|1034788",
@@ -2813,7 +2800,17 @@
           "event_type": "WF",
           "country": "South Sudan, Central African Republic",
           "weight": 1.1,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034788&episodeid=5&eventtype=WF"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034788&episodeid=6&eventtype=WF"
+        },
+        {
+          "id": "WF|1034802",
+          "title": "Forest fires in Ethiopia, South Sudan",
+          "date": "2026-12-24T00:00:00+00:00",
+          "alert_level": "Green",
+          "event_type": "WF",
+          "country": "Ethiopia, South Sudan",
+          "weight": 1.1,
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034802&episodeid=6&eventtype=WF"
         },
         {
           "id": "WF|1034799",
@@ -2823,7 +2820,37 @@
           "event_type": "WF",
           "country": "Central African Republic, South Sudan",
           "weight": 1.1,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034799&episodeid=4&eventtype=WF"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034799&episodeid=5&eventtype=WF"
+        },
+        {
+          "id": "WF|1034817",
+          "title": "Forest fires in South Sudan, Central African Republic",
+          "date": "2026-12-30T00:00:00+00:00",
+          "alert_level": "Green",
+          "event_type": "WF",
+          "country": "South Sudan, Central African Republic",
+          "weight": 1.1,
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034817&episodeid=3&eventtype=WF"
+        },
+        {
+          "id": "WF|1034820",
+          "title": "Forest fires in Ethiopia, South Sudan",
+          "date": "2026-12-20T00:00:00+00:00",
+          "alert_level": "Green",
+          "event_type": "WF",
+          "country": "Ethiopia, South Sudan",
+          "weight": 1.1,
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034820&episodeid=2&eventtype=WF"
+        },
+        {
+          "id": "WF|1034825",
+          "title": "Forest fires in Ghana, Burkina Faso",
+          "date": "2026-12-24T00:00:00+00:00",
+          "alert_level": "Green",
+          "event_type": "WF",
+          "country": "Ghana, Burkina Faso",
+          "weight": 1.1,
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034825&episodeid=2&eventtype=WF"
         },
         {
           "id": "WF|1034800",
@@ -2836,52 +2863,22 @@
           "url": "https://www.gdacs.org/report.aspx?eventid=1034800&episodeid=3&eventtype=WF"
         },
         {
-          "id": "WF|1034802",
-          "title": "Forest fires in Ethiopia, South Sudan",
-          "date": "2026-12-24T00:00:00+00:00",
-          "alert_level": "Green",
-          "event_type": "WF",
-          "country": "Ethiopia, South Sudan",
-          "weight": 1.1,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034802&episodeid=5&eventtype=WF"
-        },
-        {
-          "id": "WF|1034791",
-          "title": "Forest fires in South Sudan, Central African Republic",
-          "date": "2026-12-24T00:00:00+00:00",
-          "alert_level": "Green",
-          "event_type": "WF",
-          "country": "South Sudan, Central African Republic",
-          "weight": 1.1,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034791&episodeid=3&eventtype=WF"
-        },
-        {
-          "id": "WF|1034809",
-          "title": "Forest fires in Central African Republic, Chad",
-          "date": "2026-12-17T00:00:00+00:00",
-          "alert_level": "Green",
-          "event_type": "WF",
-          "country": "Central African Republic, Chad",
-          "weight": 1.1,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034809&episodeid=1&eventtype=WF"
-        },
-        {
-          "id": "WF|1034792",
+          "id": "WF|1034764",
           "title": "Forest fires in South Sudan, Central African Republic",
           "date": "2026-12-23T00:00:00+00:00",
           "alert_level": "Green",
           "event_type": "WF",
           "country": "South Sudan, Central African Republic",
           "weight": 1.1,
-          "url": "https://www.gdacs.org/report.aspx?eventid=1034792&episodeid=1&eventtype=WF"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034764&episodeid=10&eventtype=WF"
         }
       ]
     },
     "nasa_eonet": {
       "count": 1000,
-      "cached": true,
+      "cached": false,
       "retained": false,
-      "source_collected_at": "2026-12-31T19:53:44.483254+00:00",
+      "source_collected_at": "2027-01-01T19:55:08.973929+00:00",
       "compact": true,
       "events": [
         {
@@ -2985,6 +2982,16 @@
           "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770"
         },
         {
+          "id": "EONET_27534",
+          "title": "Wildfire in Ghana, Burkina Faso 1034825",
+          "date": "2026-12-23T19:00:00+00:00",
+          "categories": [
+            "wildfires"
+          ],
+          "weight": 4.0,
+          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034825"
+        },
+        {
           "id": "EONET_27428",
           "title": "Wildfire in Central African Republic 1034731",
           "date": "2026-12-17T19:00:00+00:00",
@@ -3023,16 +3030,6 @@
           ],
           "weight": 4.0,
           "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034532"
-        },
-        {
-          "id": "EONET_27266",
-          "title": "Wildfire in South Sudan, Central African Republic 1034573",
-          "date": "2026-12-14T19:00:00+00:00",
-          "categories": [
-            "wildfires"
-          ],
-          "weight": 4.0,
-          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034573"
         }
       ]
     },
@@ -7028,7 +7025,7 @@
       ],
       "source_url": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv?download=true",
       "cached": false,
-      "source_collected_at": "2027-01-01T06:59:31.788971+00:00"
+      "source_collected_at": "2027-01-01T19:55:05.005306+00:00"
     }
   },
   "events": [
@@ -7086,44 +7083,34 @@
       "url": "https://www.gdacs.org/report.aspx?eventid=1583419&episodeid=1753424&eventtype=EQ"
     },
     {
-      "id": "WF|1034817",
+      "id": "WF|1034829",
       "title": "Forest fires in South Sudan, Central African Republic",
-      "date": "2026-12-30T00:00:00+00:00",
+      "date": "2026-12-29T00:00:00+00:00",
       "alert_level": "Green",
       "event_type": "WF",
       "country": "South Sudan, Central African Republic",
       "weight": 1.1,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034817&episodeid=1&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034829&episodeid=1&eventtype=WF"
     },
     {
-      "id": "WF|1034820",
+      "id": "WF|1034830",
+      "title": "Forest fires in South Sudan, Central African Republic",
+      "date": "2026-12-27T00:00:00+00:00",
+      "alert_level": "Green",
+      "event_type": "WF",
+      "country": "South Sudan, Central African Republic",
+      "weight": 1.1,
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034830&episodeid=1&eventtype=WF"
+    },
+    {
+      "id": "WF|1034834",
       "title": "Forest fires in Ethiopia, South Sudan",
-      "date": "2026-12-20T00:00:00+00:00",
+      "date": "2026-12-21T00:00:00+00:00",
       "alert_level": "Green",
       "event_type": "WF",
       "country": "Ethiopia, South Sudan",
       "weight": 1.1,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034820&episodeid=1&eventtype=WF"
-    },
-    {
-      "id": "WF|1034724",
-      "title": "Forest fires in South Sudan, Central African Republic",
-      "date": "2026-12-20T00:00:00+00:00",
-      "alert_level": "Green",
-      "event_type": "WF",
-      "country": "South Sudan, Central African Republic",
-      "weight": 1.1,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034724&episodeid=13&eventtype=WF"
-    },
-    {
-      "id": "WF|1034764",
-      "title": "Forest fires in South Sudan, Central African Republic",
-      "date": "2026-12-23T00:00:00+00:00",
-      "alert_level": "Green",
-      "event_type": "WF",
-      "country": "South Sudan, Central African Republic",
-      "weight": 1.1,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034764&episodeid=10&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034834&episodeid=1&eventtype=WF"
     },
     {
       "id": "WF|1034772",
@@ -7133,7 +7120,7 @@
       "event_type": "WF",
       "country": "South Sudan, Central African Republic",
       "weight": 1.1,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034772&episodeid=9&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034772&episodeid=11&eventtype=WF"
     },
     {
       "id": "WF|1034773",
@@ -7143,7 +7130,7 @@
       "event_type": "WF",
       "country": "Ethiopia, South Sudan",
       "weight": 1.1,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034773&episodeid=7&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034773&episodeid=9&eventtype=WF"
     },
     {
       "id": "WF|1034788",
@@ -7153,7 +7140,17 @@
       "event_type": "WF",
       "country": "South Sudan, Central African Republic",
       "weight": 1.1,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034788&episodeid=5&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034788&episodeid=6&eventtype=WF"
+    },
+    {
+      "id": "WF|1034802",
+      "title": "Forest fires in Ethiopia, South Sudan",
+      "date": "2026-12-24T00:00:00+00:00",
+      "alert_level": "Green",
+      "event_type": "WF",
+      "country": "Ethiopia, South Sudan",
+      "weight": 1.1,
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034802&episodeid=6&eventtype=WF"
     },
     {
       "id": "WF|1034799",
@@ -7163,7 +7160,37 @@
       "event_type": "WF",
       "country": "Central African Republic, South Sudan",
       "weight": 1.1,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034799&episodeid=4&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034799&episodeid=5&eventtype=WF"
+    },
+    {
+      "id": "WF|1034817",
+      "title": "Forest fires in South Sudan, Central African Republic",
+      "date": "2026-12-30T00:00:00+00:00",
+      "alert_level": "Green",
+      "event_type": "WF",
+      "country": "South Sudan, Central African Republic",
+      "weight": 1.1,
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034817&episodeid=3&eventtype=WF"
+    },
+    {
+      "id": "WF|1034820",
+      "title": "Forest fires in Ethiopia, South Sudan",
+      "date": "2026-12-20T00:00:00+00:00",
+      "alert_level": "Green",
+      "event_type": "WF",
+      "country": "Ethiopia, South Sudan",
+      "weight": 1.1,
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034820&episodeid=2&eventtype=WF"
+    },
+    {
+      "id": "WF|1034825",
+      "title": "Forest fires in Ghana, Burkina Faso",
+      "date": "2026-12-24T00:00:00+00:00",
+      "alert_level": "Green",
+      "event_type": "WF",
+      "country": "Ghana, Burkina Faso",
+      "weight": 1.1,
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034825&episodeid=2&eventtype=WF"
     },
     {
       "id": "WF|1034800",
@@ -7176,44 +7203,14 @@
       "url": "https://www.gdacs.org/report.aspx?eventid=1034800&episodeid=3&eventtype=WF"
     },
     {
-      "id": "WF|1034802",
-      "title": "Forest fires in Ethiopia, South Sudan",
-      "date": "2026-12-24T00:00:00+00:00",
-      "alert_level": "Green",
-      "event_type": "WF",
-      "country": "Ethiopia, South Sudan",
-      "weight": 1.1,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034802&episodeid=5&eventtype=WF"
-    },
-    {
-      "id": "WF|1034791",
-      "title": "Forest fires in South Sudan, Central African Republic",
-      "date": "2026-12-24T00:00:00+00:00",
-      "alert_level": "Green",
-      "event_type": "WF",
-      "country": "South Sudan, Central African Republic",
-      "weight": 1.1,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034791&episodeid=3&eventtype=WF"
-    },
-    {
-      "id": "WF|1034809",
-      "title": "Forest fires in Central African Republic, Chad",
-      "date": "2026-12-17T00:00:00+00:00",
-      "alert_level": "Green",
-      "event_type": "WF",
-      "country": "Central African Republic, Chad",
-      "weight": 1.1,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034809&episodeid=1&eventtype=WF"
-    },
-    {
-      "id": "WF|1034792",
+      "id": "WF|1034764",
       "title": "Forest fires in South Sudan, Central African Republic",
       "date": "2026-12-23T00:00:00+00:00",
       "alert_level": "Green",
       "event_type": "WF",
       "country": "South Sudan, Central African Republic",
       "weight": 1.1,
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034792&episodeid=1&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034764&episodeid=10&eventtype=WF"
     },
     {
       "id": "EONET_27298",
@@ -7316,6 +7313,16 @@
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034770"
     },
     {
+      "id": "EONET_27534",
+      "title": "Wildfire in Ghana, Burkina Faso 1034825",
+      "date": "2026-12-23T19:00:00+00:00",
+      "categories": [
+        "wildfires"
+      ],
+      "weight": 4.0,
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034825"
+    },
+    {
       "id": "EONET_27428",
       "title": "Wildfire in Central African Republic 1034731",
       "date": "2026-12-17T19:00:00+00:00",
@@ -7324,16 +7331,6 @@
       ],
       "weight": 4.0,
       "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034731"
-    },
-    {
-      "id": "EONET_27307",
-      "title": "Wildfire in Ethiopia, South Sudan 1034611",
-      "date": "2026-12-15T19:00:00+00:00",
-      "categories": [
-        "wildfires"
-      ],
-      "weight": 4.0,
-      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034611"
     }
   ]
 }
